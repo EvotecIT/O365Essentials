@@ -9,6 +9,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.Identity.Client.Broker" Version="4.93.0" />
+    <PackageReference Include="Microsoft.Identity.Client.Broker" Version="4.94.0" />
   </ItemGroup>
 </Project>
