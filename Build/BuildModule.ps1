@@ -91,7 +91,7 @@
         RefreshPSD1Only                   = $true
         NETProjectPath                    = "$PSScriptRoot\..\Sources\O365Essentials.Auth\O365Essentials.Auth.csproj"
         NETProjectName                    = 'O365Essentials.Auth'
-        NETFramework                      = @('net8.0')
+        NETFramework                      = @('net10.0')
         NETBinaryModule                   = @('O365Essentials.Auth.dll')
         NETBinaryModuleCmdletScanDisabled = $true
         NETAssemblyLoadContext            = $true

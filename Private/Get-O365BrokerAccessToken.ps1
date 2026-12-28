@@ -30,8 +30,8 @@ function Get-O365BrokerAccessToken {
         }
     }
 
-    if ($PSEdition -ne 'Core' -or $PSVersionTable.PSVersion -lt [version] '7.4') {
-        throw 'MSAL WAM broker authentication requires PowerShell 7.4 or newer.'
+    if ($PSEdition -ne 'Core' -or $PSVersionTable.PSVersion -lt [version] '7.6') {
+        throw 'MSAL WAM broker authentication requires PowerShell 7.6 or newer.'
     }
 
     $BrokerClientType = 'O365Essentials.Auth.BrokerTokenClient' -as [type]

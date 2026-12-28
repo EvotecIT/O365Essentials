@@ -24,4 +24,4 @@ $Credential = Get-Credential -UserName 'admin@contoso.com'
 Connect-O365Admin -UseWam -Credential $Credential -Tenant '00000000-0000-0000-0000-000000000000' -ForceRefresh -Verbose
 ```
 
-Prefer PowerShell 7 or newer so REST errors are easier to read.
+Prefer PowerShell 7.6 or newer so REST errors are easier to read.

@@ -1,4 +1,7 @@
 # O365Essentials Release History
+## Unreleased
+- **Breaking:** PowerShell 7.4 is no longer supported. Use PowerShell 7.6 or later, also for WAM sign-in. Windows PowerShell 5.1 stays.
+
 ## 1.0.4 - 2026.11.11
 - Fix default browser authentication for Microsoft 365 admin APIs by using the Azure PowerShell client identity. WAM remains optional.
 - Fix browser launch and OAuth callback parsing in Windows PowerShell 5.1.
