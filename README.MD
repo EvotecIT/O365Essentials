@@ -30,7 +30,7 @@ This module wouldn't happen without great help from following people:
 - [Jannick Oeben](https://twitter.com/JannickOeben)
 - [Jos Lieben](https://twitter.com/joslieben)
 
-It is recommended to use **PowerShell 7** or higher. While the module does work in PowerShell 5.1 the error handling of RestMethod is superior in PowerShell 7 so all errors are more readable in it.
+It is recommended to use **PowerShell 7.6** or later. While the module does work in PowerShell 5.1 the error handling of RestMethod is superior in PowerShell 7 so all errors are more readable in it.
 
 I've written a blog post with more information about this module [O365Essentials](https://evotec.xyz/configuring-office-365-settings-using-powershell-the-non-supported-way/).
 It contains detailed information about the module, including what's available, how things work and how to use it.
@@ -72,13 +72,13 @@ $null = Connect-O365Admin -Verbose -Credential $Credentials
 
 For interactive sign-in with MFA, omit `-Credential` and complete the Microsoft
 sign-in in your browser. This default flow works in Windows PowerShell 5.1 and
-PowerShell 7; it does not require WAM.
+PowerShell 7.6 or later; it does not require WAM.
 
 ```powershell
 $null = Connect-O365Admin -Verbose
 ```
 
-On Windows PowerShell 7.4+, you can opt into the Web Account Manager broker
+On Windows PowerShell 7.6+, you can opt into the Web Account Manager broker
 through the bundled MSAL helper. This allows Windows Hello, Conditional Access,
 FIDO, and the Windows account picker to participate in delegated sign-in while
 the MSAL assemblies stay isolated inside the packaged module:

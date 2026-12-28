@@ -68,7 +68,7 @@ namespace O365Essentials.Auth
     }
 }
 
-Describe 'Get-O365BrokerAccessToken' -Skip:($PSEdition -ne 'Core' -or $PSVersionTable.PSVersion -lt [version] '7.4') {
+Describe 'Get-O365BrokerAccessToken' -Skip:($PSEdition -ne 'Core' -or $PSVersionTable.PSVersion -lt [version] '7.6') {
     It 'uses the admin resource WAM client by default for resource requests' {
         InModuleScope O365Essentials {
             Get-O365BrokerAccessToken -ResourceUrl 'https://admin.microsoft.com/' -Account 'user@contoso.com' | Out-Null
